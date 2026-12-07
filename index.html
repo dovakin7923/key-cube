@@ -17,8 +17,9 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"></noscript>
+    <link rel="preload" as="image" href="img/hero.webp" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -53,7 +54,7 @@
                     </p>
                     <div class="btn-row"><a class="btn" href="contacts.html">Забронировать стол</a><a
                             class="btn btn-ghost" href="games.html">Выбрать игру</a></div>
-                </div><img src="img/hero.webp" alt="Игроки за настольной игрой: рука переставляет фишку на поле"
+                </div><img src="img/hero.webp" fetchpriority="high" alt="Игроки за настольной игрой: рука переставляет фишку на поле"
                     width="640" height="520">
             </div>
         </section>
