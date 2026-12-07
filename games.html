@@ -1,45 +1,306 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Каталог настольных игр для компании: фильтр по числу игроков</title>
-<meta name="description" content="Каталог настольных игр студии: фильтр по числу игроков, времени партии и типу. Семейные, командные и кооперативные игры с описанием.">
-<link rel="canonical" href="https://USERNAME.github.io/key-i-kubik/games.html">
-<meta property="og:title" content="Каталог настольных игр для компании: фильтр по числу игроков"><meta property="og:description" content="Каталог настольных игр студии: фильтр по числу игроков, времени партии и типу. Семейные, командные и кооперативные игры с описанием."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог настольных игр для компании: фильтр по числу игроков</title>
+    <meta name="description"
+        content="Каталог настольных игр студии: фильтр по числу игроков, времени партии и типу. Семейные, командные и кооперативные игры с описанием.">
+    <link rel="canonical" href="https://dovakin7923.github.io/key-cube/games.html">
+    <meta property="og:title" content="Каталог настольных игр для компании: фильтр по числу игроков">
+    <meta property="og:description"
+        content="Каталог настольных игр студии: фильтр по числу игроков, времени партии и типу. Семейные, командные и кооперативные игры с описанием.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<a class="skip" href="#content">К основному содержанию</a>
-<header class="site-header"><div class="container header-row">
-<a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"><span>Ключ и Кубик</span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
-<nav class="main-nav" id="main-nav" aria-label="Основное меню"><ul><li><a href="index.html">Главная</a></li><li><a href="games.html" aria-current="page">Игры</a></li><li><a href="quests.html">Квесты</a></li><li><a href="prices.html">Цены</a></li><li><a href="journal.html">Журнал</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
-</div></header>
-<main id="content">
-<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / Игры</nav><h1>Каталог настольных игр</h1><p>Десять игр на любой состав. Укажите число игроков или время партии, и список сократится.</p></div></section>
-<section class="section "><div class="container"><form id="filter-form" class="filter-bar panel" novalidate aria-label="Фильтр игр">
-<div class="field wide"><label for="f-q">Поиск по названию и описанию</label><input id="f-q" type="search" placeholder="Например: команда" autocomplete="off"></div>
-<div class="field"><label for="f-players">Игроков</label><input id="f-players" type="text" inputmode="numeric" placeholder="1–12" aria-describedby="f-players-error"><p class="error-text" id="f-players-error" role="alert"></p></div>
-<div class="field"><label for="f-time">Партия не дольше</label><select id="f-time"><option value="">Любая</option><option value="15">15 минут</option><option value="30">30 минут</option><option value="60">60 минут</option><option value="90">90 минут</option></select></div>
-<div class="field"><label for="f-type">Тип</label><select id="f-type"><option value="">Все</option><option value="family">Семейные</option><option value="party">Для компании</option><option value="strategy">Стратегии</option><option value="coop">Кооперативные</option></select></div>
-<button class="btn btn-ghost" type="reset">Сбросить</button></form>
-<p class="count" id="f-count" aria-live="polite"></p>
-<div class="grid grid-3" id="game-grid"><article class="card" data-game data-title="Каркассон" data-text="Выкладываем плитки, строим города, дороги и поля и расставляем своих подданных." data-min="2" data-max="5" data-time="35" data-type="family"><img src="img/game-carcassonne.webp" alt="Фото настольной игры «Каркассон»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Каркассон</h3><p>Выкладываем плитки, строим города, дороги и поля и расставляем своих подданных.</p><ul class="tags"><li>2–5 игроков</li><li>35 мин</li><li>7+</li></ul><a class="btn btn-ghost" href="game.html?id=carcassonne">Подробнее<span class="sr"> об игре «Каркассон»</span></a></div></article><article class="card" data-game data-title="Диксит" data-text="Угадываем, какую из необычных картинок загадал рассказчик." data-min="3" data-max="6" data-time="30" data-type="party"><img src="img/game-dixit.webp" alt="Фото настольной игры «Диксит»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Диксит</h3><p>Угадываем, какую из необычных картинок загадал рассказчик.</p><ul class="tags"><li>3–6 игроков</li><li>30 мин</li><li>8+</li></ul><a class="btn btn-ghost" href="game.html?id=dixit">Подробнее<span class="sr"> об игре «Диксит»</span></a></div></article><article class="card" data-game data-title="Кодовые имена" data-text="Две команды ищут своих агентов по однословным подсказкам капитанов." data-min="4" data-max="8" data-time="15" data-type="party"><img src="img/game-codenames.webp" alt="Фото настольной игры «Кодовые имена»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Кодовые имена</h3><p>Две команды ищут своих агентов по однословным подсказкам капитанов.</p><ul class="tags"><li>4–8 игроков</li><li>15 мин</li><li>10+</li></ul><a class="btn btn-ghost" href="game.html?id=codenames">Подробнее<span class="sr"> об игре «Кодовые имена»</span></a></div></article><article class="card" data-game data-title="Колонизаторы" data-text="Развиваем поселения на острове, добываем ресурсы и торгуемся с соседями." data-min="3" data-max="4" data-time="75" data-type="strategy"><img src="img/game-catan.webp" alt="Фото настольной игры «Колонизаторы»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Колонизаторы</h3><p>Развиваем поселения на острове, добываем ресурсы и торгуемся с соседями.</p><ul class="tags"><li>3–4 игроков</li><li>75 мин</li><li>10+</li></ul><a class="btn btn-ghost" href="game.html?id=catan">Подробнее<span class="sr"> об игре «Колонизаторы»</span></a></div></article><article class="card" data-game data-title="Билет на поезд" data-text="Прокладываем железнодорожные маршруты и выполняем карточки заданий." data-min="2" data-max="5" data-time="60" data-type="strategy"><img src="img/game-ticket.webp" alt="Фото настольной игры «Билет на поезд»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Билет на поезд</h3><p>Прокладываем железнодорожные маршруты и выполняем карточки заданий.</p><ul class="tags"><li>2–5 игроков</li><li>60 мин</li><li>8+</li></ul><a class="btn btn-ghost" href="game.html?id=ticket">Подробнее<span class="sr"> об игре «Билет на поезд»</span></a></div></article><article class="card" data-game data-title="Пандемия" data-text="Команда специалистов вместе сдерживает очаги болезней на карте мира." data-min="2" data-max="4" data-time="45" data-type="coop"><img src="img/game-pandemic.webp" alt="Фото настольной игры «Пандемия»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Пандемия</h3><p>Команда специалистов вместе сдерживает очаги болезней на карте мира.</p><ul class="tags"><li>2–4 игроков</li><li>45 мин</li><li>8+</li></ul><a class="btn btn-ghost" href="game.html?id=pandemic">Подробнее<span class="sr"> об игре «Пандемия»</span></a></div></article><article class="card" data-game data-title="Взрывные котята" data-text="Быстрая карточная игра: тянем карты и стараемся не вытянуть взрывного котёнка." data-min="2" data-max="5" data-time="15" data-type="party"><img src="img/game-kittens.webp" alt="Фото настольной игры «Взрывные котята»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Взрывные котята</h3><p>Быстрая карточная игра: тянем карты и стараемся не вытянуть взрывного котёнка.</p><ul class="tags"><li>2–5 игроков</li><li>15 мин</li><li>7+</li></ul><a class="btn btn-ghost" href="game.html?id=kittens">Подробнее<span class="sr"> об игре «Взрывные котята»</span></a></div></article><article class="card" data-game data-title="Доббл" data-text="Скоростная игра на внимательность: найдите одинаковый символ на двух картах." data-min="2" data-max="8" data-time="15" data-type="family"><img src="img/game-dobble.webp" alt="Фото настольной игры «Доббл»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Доббл</h3><p>Скоростная игра на внимательность: найдите одинаковый символ на двух картах.</p><ul class="tags"><li>2–8 игроков</li><li>15 мин</li><li>6+</li></ul><a class="btn btn-ghost" href="game.html?id=dobble">Подробнее<span class="sr"> об игре «Доббл»</span></a></div></article><article class="card" data-game data-title="Манчкин" data-text="Юмористическая карточная игра про прохождение подземелья и подножки друзьям." data-min="3" data-max="6" data-time="60" data-type="party"><img src="img/game-munchkin.webp" alt="Фото настольной игры «Манчкин»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Манчкин</h3><p>Юмористическая карточная игра про прохождение подземелья и подножки друзьям.</p><ul class="tags"><li>3–6 игроков</li><li>60 мин</li><li>12+</li></ul><a class="btn btn-ghost" href="game.html?id=munchkin">Подробнее<span class="sr"> об игре «Манчкин»</span></a></div></article><article class="card" data-game data-title="Лабиринт совпадений" data-text="Спокойная головоломка для одного или нескольких игроков: собираем узор по условиям." data-min="1" data-max="4" data-time="40" data-type="coop"><img src="img/game-labyrinth.webp" alt="Фото настольной игры «Лабиринт совпадений»" width="600" height="400" loading="lazy"><div class="card-body"><h3>Лабиринт совпадений</h3><p>Спокойная головоломка для одного или нескольких игроков: собираем узор по условиям.</p><ul class="tags"><li>1–4 игроков</li><li>40 мин</li><li>10+</li></ul><a class="btn btn-ghost" href="game.html?id=labyrinth">Подробнее<span class="sr"> об игре «Лабиринт совпадений»</span></a></div></article></div>
-<div class="empty" id="f-empty" hidden><h2>Ничего не найдено</h2><p id="f-empty-msg"></p><button class="btn btn-dark" type="button" id="f-reset-empty">Сбросить фильтры</button></div></div></section><section class="section alt"><div class="container"><div class="two-col"><div><h2>Как читать карточку игры</h2><p>«Игроков» показывает допустимый состав, «время» — среднюю длительность партии без объяснения правил, а возраст — рекомендацию издателя. В студии мы ориентируемся на состав компании сильнее, чем на возраст.</p></div><div><h2>Не знаете, что выбрать?</h2><p>Если в компании есть новички, берите короткие игры до 30 минут. Для опытных игроков подойдут стратегии. Подробный разбор — в <a href="article.html">статье о выборе игры для компании</a>.</p></div></div></div></section><section class="section "><div class="container"><div class="band"><div><h2>Игра выбрана?</h2><p>Узнайте, сколько будет стоить вечер в зале.</p></div><a class="btn" href="prices.html">Рассчитать стоимость</a></div></div></section>
-</main>
-<footer class="site-footer"><div class="container">
-<div class="footer-grid">
-<div><h2>Ключ и Кубик</h2><p>Студия настольных игр и квестов: приходите компанией, а правила мы объясним.</p></div>
-<div><h2>Разделы</h2><ul><li><a href="index.html">Главная</a></li><li><a href="games.html">Игры</a></li><li><a href="quests.html">Квесты</a></li></ul></div>
-<div><h2>Ещё</h2><ul><li><a href="prices.html">Цены</a></li><li><a href="journal.html">Журнал</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
-<div><h2>Связаться</h2><ul><li>Телефон: +7 (000) 000-00-00</li><li>Пн–чт 14:00–23:00, пт–вс 12:00–01:00</li><li><a href="contacts.html">Оставить заявку</a></li><li><a href="sitemap.xml">Карта сайта (XML)</a></li></ul></div>
-</div>
-<p class="copy">© 2026 Ключ и Кубик.</p>
-</div></footer>
-<script src="js/common.js" defer></script><script src="js/filter.js" defer></script>
+    <a class="skip" href="#content">К основному содержанию</a>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"><span>Ключ и
+                    Кубик</span></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+            <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="games.html" aria-current="page">Игры</a></li>
+                    <li><a href="quests.html">Квесты</a></li>
+                    <li><a href="prices.html">Цены</a></li>
+                    <li><a href="journal.html">Журнал</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="content">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / Игры</nav>
+                <h1>Каталог настольных игр</h1>
+                <p>Десять игр на любой состав. Укажите число игроков или время партии, и список сократится.</p>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="container">
+                <form id="filter-form" class="filter-bar panel" novalidate aria-label="Фильтр игр">
+                    <div class="field wide"><label for="f-q">Поиск по названию и описанию</label><input id="f-q"
+                            type="search" placeholder="Например: команда" autocomplete="off"></div>
+                    <div class="field"><label for="f-players">Игроков</label><input id="f-players" type="text"
+                            inputmode="numeric" placeholder="1–12" aria-describedby="f-players-error">
+                        <p class="error-text" id="f-players-error" role="alert"></p>
+                    </div>
+                    <div class="field"><label for="f-time">Партия не дольше</label><select id="f-time">
+                            <option value="">Любая</option>
+                            <option value="15">15 минут</option>
+                            <option value="30">30 минут</option>
+                            <option value="60">60 минут</option>
+                            <option value="90">90 минут</option>
+                        </select></div>
+                    <div class="field"><label for="f-type">Тип</label><select id="f-type">
+                            <option value="">Все</option>
+                            <option value="family">Семейные</option>
+                            <option value="party">Для компании</option>
+                            <option value="strategy">Стратегии</option>
+                            <option value="coop">Кооперативные</option>
+                        </select></div>
+                    <button class="btn btn-ghost" type="reset">Сбросить</button>
+                </form>
+                <p class="count" id="f-count" aria-live="polite"></p>
+                <div class="grid grid-3" id="game-grid">
+                    <article class="card" data-game data-title="Каркассон"
+                        data-text="Выкладываем плитки, строим города, дороги и поля и расставляем своих подданных."
+                        data-min="2" data-max="5" data-time="35" data-type="family"><img src="img/game-carcassonne.webp"
+                            alt="Фото настольной игры «Каркассон»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Каркассон</h3>
+                            <p>Выкладываем плитки, строим города, дороги и поля и расставляем своих подданных.</p>
+                            <ul class="tags">
+                                <li>2–5 игроков</li>
+                                <li>35 мин</li>
+                                <li>7+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=carcassonne">Подробнее<span class="sr"> об
+                                    игре «Каркассон»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Диксит"
+                        data-text="Угадываем, какую из необычных картинок загадал рассказчик." data-min="3" data-max="6"
+                        data-time="30" data-type="party"><img src="img/game-dixit.webp"
+                            alt="Фото настольной игры «Диксит»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Диксит</h3>
+                            <p>Угадываем, какую из необычных картинок загадал рассказчик.</p>
+                            <ul class="tags">
+                                <li>3–6 игроков</li>
+                                <li>30 мин</li>
+                                <li>8+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=dixit">Подробнее<span class="sr"> об игре
+                                    «Диксит»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Кодовые имена"
+                        data-text="Две команды ищут своих агентов по однословным подсказкам капитанов." data-min="4"
+                        data-max="8" data-time="15" data-type="party"><img src="img/game-codenames.webp"
+                            alt="Фото настольной игры «Кодовые имена»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Кодовые имена</h3>
+                            <p>Две команды ищут своих агентов по однословным подсказкам капитанов.</p>
+                            <ul class="tags">
+                                <li>4–8 игроков</li>
+                                <li>15 мин</li>
+                                <li>10+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=codenames">Подробнее<span class="sr"> об
+                                    игре «Кодовые имена»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Колонизаторы"
+                        data-text="Развиваем поселения на острове, добываем ресурсы и торгуемся с соседями."
+                        data-min="3" data-max="4" data-time="75" data-type="strategy"><img src="img/game-catan.webp"
+                            alt="Фото настольной игры «Колонизаторы»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Колонизаторы</h3>
+                            <p>Развиваем поселения на острове, добываем ресурсы и торгуемся с соседями.</p>
+                            <ul class="tags">
+                                <li>3–4 игроков</li>
+                                <li>75 мин</li>
+                                <li>10+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=catan">Подробнее<span class="sr"> об игре
+                                    «Колонизаторы»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Билет на поезд"
+                        data-text="Прокладываем железнодорожные маршруты и выполняем карточки заданий." data-min="2"
+                        data-max="5" data-time="60" data-type="strategy"><img src="img/game-ticket.webp"
+                            alt="Фото настольной игры «Билет на поезд»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Билет на поезд</h3>
+                            <p>Прокладываем железнодорожные маршруты и выполняем карточки заданий.</p>
+                            <ul class="tags">
+                                <li>2–5 игроков</li>
+                                <li>60 мин</li>
+                                <li>8+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=ticket">Подробнее<span class="sr"> об игре
+                                    «Билет на поезд»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Пандемия"
+                        data-text="Команда специалистов вместе сдерживает очаги болезней на карте мира." data-min="2"
+                        data-max="4" data-time="45" data-type="coop"><img src="img/game-pandemic.webp"
+                            alt="Фото настольной игры «Пандемия»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Пандемия</h3>
+                            <p>Команда специалистов вместе сдерживает очаги болезней на карте мира.</p>
+                            <ul class="tags">
+                                <li>2–4 игроков</li>
+                                <li>45 мин</li>
+                                <li>8+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=pandemic">Подробнее<span class="sr"> об
+                                    игре «Пандемия»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Взрывные котята"
+                        data-text="Быстрая карточная игра: тянем карты и стараемся не вытянуть взрывного котёнка."
+                        data-min="2" data-max="5" data-time="15" data-type="party"><img src="img/game-kittens.webp"
+                            alt="Фото настольной игры «Взрывные котята»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Взрывные котята</h3>
+                            <p>Быстрая карточная игра: тянем карты и стараемся не вытянуть взрывного котёнка.</p>
+                            <ul class="tags">
+                                <li>2–5 игроков</li>
+                                <li>15 мин</li>
+                                <li>7+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=kittens">Подробнее<span class="sr"> об игре
+                                    «Взрывные котята»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Доббл"
+                        data-text="Скоростная игра на внимательность: найдите одинаковый символ на двух картах."
+                        data-min="2" data-max="8" data-time="15" data-type="family"><img src="img/game-dobble.webp"
+                            alt="Фото настольной игры «Доббл»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Доббл</h3>
+                            <p>Скоростная игра на внимательность: найдите одинаковый символ на двух картах.</p>
+                            <ul class="tags">
+                                <li>2–8 игроков</li>
+                                <li>15 мин</li>
+                                <li>6+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=dobble">Подробнее<span class="sr"> об игре
+                                    «Доббл»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Манчкин"
+                        data-text="Юмористическая карточная игра про прохождение подземелья и подножки друзьям."
+                        data-min="3" data-max="6" data-time="60" data-type="party"><img src="img/game-munchkin.webp"
+                            alt="Фото настольной игры «Манчкин»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Манчкин</h3>
+                            <p>Юмористическая карточная игра про прохождение подземелья и подножки друзьям.</p>
+                            <ul class="tags">
+                                <li>3–6 игроков</li>
+                                <li>60 мин</li>
+                                <li>12+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=munchkin">Подробнее<span class="sr"> об
+                                    игре «Манчкин»</span></a>
+                        </div>
+                    </article>
+                    <article class="card" data-game data-title="Лабиринт совпадений"
+                        data-text="Спокойная головоломка для одного или нескольких игроков: собираем узор по условиям."
+                        data-min="1" data-max="4" data-time="40" data-type="coop"><img src="img/game-labyrinth.webp"
+                            alt="Фото настольной игры «Лабиринт совпадений»" width="600" height="400" loading="lazy">
+                        <div class="card-body">
+                            <h3>Лабиринт совпадений</h3>
+                            <p>Спокойная головоломка для одного или нескольких игроков: собираем узор по условиям.</p>
+                            <ul class="tags">
+                                <li>1–4 игроков</li>
+                                <li>40 мин</li>
+                                <li>10+</li>
+                            </ul><a class="btn btn-ghost" href="game.html?id=labyrinth">Подробнее<span class="sr"> об
+                                    игре «Лабиринт совпадений»</span></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="empty" id="f-empty" hidden>
+                    <h2>Ничего не найдено</h2>
+                    <p id="f-empty-msg"></p><button class="btn btn-dark" type="button" id="f-reset-empty">Сбросить
+                        фильтры</button>
+                </div>
+            </div>
+        </section>
+        <section class="section alt">
+            <div class="container">
+                <div class="two-col">
+                    <div>
+                        <h2>Как читать карточку игры</h2>
+                        <p>«Игроков» показывает допустимый состав, «время» — среднюю длительность партии без объяснения
+                            правил, а возраст — рекомендацию издателя. В студии мы ориентируемся на состав компании
+                            сильнее, чем на возраст.</p>
+                    </div>
+                    <div>
+                        <h2>Не знаете, что выбрать?</h2>
+                        <p>Если в компании есть новички, берите короткие игры до 30 минут. Для опытных игроков подойдут
+                            стратегии. Подробный разбор — в <a href="article.html">статье о выборе игры для
+                                компании</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="container">
+                <div class="band">
+                    <div>
+                        <h2>Игра выбрана?</h2>
+                        <p>Узнайте, сколько будет стоить вечер в зале.</p>
+                    </div><a class="btn" href="prices.html">Рассчитать стоимость</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2>Ключ и Кубик</h2>
+                    <p>Студия настольных игр и квестов: приходите компанией, а правила мы объясним.</p>
+                </div>
+                <div>
+                    <h2>Разделы</h2>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                        <li><a href="quests.html">Квесты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Ещё</h2>
+                    <ul>
+                        <li><a href="prices.html">Цены</a></li>
+                        <li><a href="journal.html">Журнал</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Связаться</h2>
+                    <ul>
+                        <li>Телефон: +7 (000) 000-00-00</li>
+                        <li>Пн–чт 14:00–23:00, пт–вс 12:00–01:00</li>
+                        <li><a href="contacts.html">Оставить заявку</a></li>
+                        <li><a href="sitemap.xml">Карта сайта (XML)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">© 2026 Ключ и Кубик.</p>
+        </div>
+    </footer>
+    <script src="js/common.js" defer></script>
+    <script src="js/filter.js" defer></script>
 </body>
+
 </html>

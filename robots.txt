@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dovakin7923.github.io/key-cube/sitemap.xml
