@@ -67,7 +67,7 @@
     var errs = validate();
     if (errs.length) {
       summary.hidden = false; preview.hidden = true;
-      summary.innerHTML = '<strong>Форма не отправлена — исправьте ' + errs.length + ' ' + (errs.length === 1 ? 'поле' : 'поля/полей') + ':</strong><ul></ul>';
+      summary.innerHTML = '<strong>Форма не отправлена — исправьте ' + errs.length + ' ' + (function (n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'поле' : (a >= 2 && a <= 4 && (b < 12 || b > 14)) ? 'поля' : 'полей'; })(errs.length) + ':</strong><ul></ul>';
       var ul = summary.querySelector('ul');
       errs.forEach(function (x) { var li = document.createElement('li'); li.textContent = x[1]; ul.appendChild(li); });
       field(errs[0][0]).focus();

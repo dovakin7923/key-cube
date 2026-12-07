@@ -53,8 +53,8 @@
       lines.push('Праздник (2 часа): 4 500 ₽ за 8 гостей' + (p > 8 ? '; доплата за ' + (p - 8) + ' чел. × 400 ₽' : ''));
     }
     var total = base;
-    if (weekend.checked) { total = total * 1.15; lines.push('Выходной тариф: +15 % → ' + rub(total)); }
-    if (code === 'ИГРА10') { total = total * 0.9; lines.push('Промокод ИГРА10: −10 % → ' + rub(total)); }
+    if (weekend.checked) { total = Math.round(total * 115) / 100; lines.push('Выходной тариф: +15 % → ' + rub(total)); }
+    if (code === 'ИГРА10') { total = Math.round(total * 90) / 100; lines.push('Промокод ИГРА10: −10 % → ' + rub(total)); }
     out.hidden = false; empty.hidden = true;
     out.innerHTML = '<p class="label">Предварительная стоимость</p><p class="total"></p><ul></ul><p class="hint">Расчёт предварительный и не является офертой. Итог подтверждает администратор.</p>';
     out.querySelector('.total').textContent = rub(total);
